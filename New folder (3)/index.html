@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نظام إدارة النتائج</title>
+</head>
+<body>
+  <div class="container py-4">
+    <h1>نظام إدارة النتائج</h1>
+    <div id="errorBox" class="alert alert-danger d-none"></div>
+    <label>اسم الطالب</label>
+    <input type="text" id="studentName" class="form-control mb-2">
+    <label>درجة المادة 1</label>
+    <input type="number" id="grade1" class="form-control mb-2">
+    <label>درجة المادة 2</label>
+    <input type="number" id="grade2" class="form-control mb-2">
+    <label>درجة المادة 3</label>
+    <input type="number" id="grade3" class="form-control mb-2">
+    <label>نسبة الحضور</label>
+    <input type="number" id="attendance" class="form-control mb-3">
+    <button id="addBtn" class="btn btn-primary w-100 mb-2">إضافة طالب</button>
+    <button id="raffaBtn" class="btn btn-warning w-100 mb-4">تفعيل لجنة الرأفة</button>
+    <h4>قائمة الطلاب</h4>
+    <div id="studentsListDiv">لسه مفيش طلاب...</div>
+    <h4 class="mt-4">التقرير النهائي - لجنة الرأفة</h4>
+    <div id="reportDiv">اضغطي على زر لجنة الرأفة لعرض التقرير</div>
+  </div>
+<script src="index.js"></script>
+</body>
+</html>
